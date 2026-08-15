@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DopaMind — Privacy Policy</title>
+<style>
+  :root { color-scheme: light; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #fafbfd;
+    color: #1c2333;
+    line-height: 1.65;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; letter-spacing: -0.01em; margin-bottom: 0.25rem; }
+  .meta { color: #5a647a; font-size: 0.95rem; margin-bottom: 1.75rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 0.6rem; letter-spacing: -0.01em; }
+  p { margin-bottom: 0.9rem; }
+  ul { margin: 0 0 0.9rem 1.4rem; }
+  li { margin-bottom: 0.55rem; }
+  strong { color: #10182b; }
+  .tldr {
+    background: #eef3fc;
+    border: 1px solid #d5e1f5;
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    color: #23386b;
+  }
+  a { color: #2b5bd7; }
+  footer { margin-top: 3rem; font-size: 0.85rem; color: #7a8299; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DopaMind Privacy Policy</h1>
+  <p class="meta">Effective date: 13 July 2026</p>
+
+  <p class="tldr">The short version: nothing leaves your device.</p>
+
+  <p>DopaMind (&ldquo;the app&rdquo;) is a digital-wellbeing and learning app made by an independent developer based in Australia. This policy explains what data the app handles, where it lives, and what leaves your device.</p>
+
+  <h2>1. What we collect</h2>
+  <p><strong>Nothing.</strong></p>
+  <p>DopaMind has no accounts, no sign-up, no backend servers, no analytics, no advertising, and no third-party SDKs that transmit data. The app makes no network calls. All learning content ships inside the app itself, and everything you do in the app &mdash; your settings, your learning progress, your streaks, which apps you choose to protect &mdash; is stored only in a local database (SQLite) on your device.</p>
+  <p>We never see any of it. We cannot see any of it, because it is never sent anywhere.</p>
+
+  <h2>2. How the app uses Android permissions</h2>
+  <p>DopaMind asks for a small number of Android permissions to do its one job: showing you a short learning gate when you open an app you have chosen to protect. Each permission is requested explicitly, in the app, with an explanation, and each works entirely on your device.</p>
+  <ul>
+    <li><strong>Usage Access (PACKAGE_USAGE_STATS).</strong> Used only to detect when an app you selected comes to the foreground, so the learning gate can appear. This detection happens on-device, in the moment. The identity of the foreground app is used only for the gate logic &mdash; it is not stored beyond that logic, not compiled into any history, and never transmitted anywhere.</li>
+    <li><strong>Display over other apps (SYSTEM_ALERT_WINDOW).</strong> Used only to draw the learning gate over an app you chose to protect. It is never used for ads or for anything you did not set up yourself.</li>
+    <li><strong>Foreground service and its notification.</strong> A persistent service keeps watch for your selected apps; Android requires it to show a notification while running.</li>
+    <li><strong>Run at startup.</strong> Resumes your protection after the phone restarts.</li>
+    <li><strong>Ignore battery optimisations (optional).</strong> If you choose to enable it, this keeps the monitor service from being paused by the system. You can decline it and the app still works.</li>
+    <li><strong>Vibrate.</strong> Haptic feedback.</li>
+  </ul>
+  <p>DopaMind protects only the apps <em>you</em> select, on <em>your</em> device. It is not a parental-control or monitoring tool and cannot observe anyone else&rsquo;s device.</p>
+
+  <h2>3. Data storage and deletion</h2>
+  <p>All app data lives in a local SQLite database on your device. To delete it:</p>
+  <ul>
+    <li>use the <strong>&ldquo;Reset Progress&rdquo;</strong> option inside the app (Settings &rarr; Privacy &amp; data) to erase your learning history and statistics, or</li>
+    <li>uninstall the app &mdash; Android removes all of the app&rsquo;s local data, including every setting and record, or</li>
+    <li>use Android&rsquo;s system setting to clear the app&rsquo;s storage.</li>
+  </ul>
+  <p>There is no server-side copy to delete, because none exists.</p>
+
+  <h2>4. Children</h2>
+  <p>DopaMind is not directed at children under 13. It is a self-directed tool intended for adults and general audiences managing their own screen time.</p>
+
+  <h2>5. Changes to this policy</h2>
+  <p>If a future version of the app changes what data it handles (for example, if we ever add optional accounts or subscriptions), we will update this policy and change the effective date before that version ships.</p>
+
+  <h2>6. Contact</h2>
+  <p>Questions about this policy: <a href="mailto:jhuynh208@gmail.com">jhuynh208@gmail.com</a></p>
+
+  <h2>7. Governing law</h2>
+  <p>This policy is governed by the laws of Australia.</p>
+
+  <footer>DopaMind &middot; com.dopamind.app &middot; v1.0.0</footer>
+</main>
+</body>
+</html>
